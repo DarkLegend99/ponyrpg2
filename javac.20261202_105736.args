@@ -1,0 +1,6 @@
+-proc:none
+-Xmaxerrs
+8000
+-d
+/tmp/out
+@/tmp/srcs.txt
